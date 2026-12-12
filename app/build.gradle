@@ -1,0 +1,16 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'ro.agro.voice'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'ro.agro.voice'
+        minSdk 23
+        targetSdk 35
+        versionCode 1
+        versionName '1.0'
+    }
+}
